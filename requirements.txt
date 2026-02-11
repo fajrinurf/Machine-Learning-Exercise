@@ -1,0 +1,16 @@
+pandas
+numpy
+scipy
+scikit-learn
+xgboost
+torch
+torchvision
+matplotlib
+seaborn
+bokeh
+jupyter-book
+streamlit
+plotly
+nbconvert
+nbformat
+PyYAML

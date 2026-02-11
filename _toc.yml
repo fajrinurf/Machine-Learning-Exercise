@@ -1,0 +1,88 @@
+format: jb-book
+root: README
+parts:
+- caption: Week 01
+  chapters:
+  - file: Week 01/Week1 All Exercice.ipynb
+  - file: Week 01/Week1 All Non Exercice.ipynb
+  - file: Week 01/01. Basic Data Exploration/Basic Data Exploration.ipynb
+  - file: Week 01/01. Basic Data Exploration/Exercise.ipynb
+  - file: Week 01/02. Your First Machine Learning Model/Exercice.ipynb
+  - file: Week 01/02. Your First Machine Learning Model/Your First Machine Learning
+      Model.ipynb
+  - file: Week 01/03. Model Validation/Exercice.ipynb
+  - file: Week 01/03. Model Validation/Model Validation.ipynb
+  - file: Week 01/04. Underfiting dan Overviting/Exercices.ipynb
+  - file: Week 01/04. Underfiting dan Overviting/Underfiting dan Overviting.ipynb
+  - file: Week 01/05. Random Frorest/Exercice.ipynb
+  - file: Week 01/05. Random Frorest/Random Frorest.ipynb
+- caption: Week 02
+  chapters:
+  - file: Week 02/Linear Model.ipynb
+- caption: Week 03
+  chapters:
+  - file: Week 03/Kaggle KNN.ipynb
+- caption: Week 04
+  chapters:
+  - file: Week 04/Bokeh.ipynb
+  - file: Week 04/seaborn.ipynb
+- caption: Week 05
+  chapters:
+  - file: Week 05/LDA Scikitlearn.ipynb
+  - file: Week 05/PCA Customers.ipynb
+  - file: Week 05/PCA Scikitlearn 2.ipynb
+  - file: Week 05/PCA Scikitlearn.ipynb
+  - file: Week 05/PCA consumer.ipynb
+  - file: Week 05/PCA, LDA, SVD.ipynb
+  - file: Week 05/SVD Scikitlearn.ipynb
+- caption: Week 06
+  chapters:
+  - file: Week 06/DBSCAN Scikitlearn.ipynb
+  - file: Week 06/K-Means Anime 2.ipynb
+  - file: Week 06/K-Means Anime.ipynb
+  - file: Week 06/K-Means Pokemon.ipynb
+  - file: Week 06/K-Means Scikitlearn 2.ipynb
+  - file: Week 06/K-Means Scikitlearn.ipynb
+  - file: Week 06/Mean-Shift Scikitlearn.ipynb
+- caption: Week 07
+  chapters:
+  - file: Week 07/Exercice XGBosst.ipynb
+  - file: Week 07/IntroductionXGBoost.ipynb
+  - file: Week 07/X-GBoost Pokemon Code 2.ipynb
+  - file: Week 07/X-GBoost Pokemon.ipynb
+  - file: Week 07/X-GBoost ScikitLearn.ipynb
+  - file: Week 07/X-GBoost Taxi.ipynb
+  - file: Week 07/Xgboost.ipynb
+- caption: Week 08
+  chapters:
+  - file: Week 08/Untitled.ipynb
+- caption: Week 09
+  chapters:
+  - file: Week 09/Homework_9_chapter_3.ipynb
+  - file: Week 09/Homework_9_chapter_4.ipynb
+- caption: Week 10
+  chapters:
+  - file: Week 10/Week 10  Save, Load and Use Model.ipynb
+  - file: Week 10/Week 10 Automatic Differentiation.ipynb
+  - file: Week 10/Week 10 Build Model.ipynb
+  - file: Week 10/Week 10 Datasets & DataLoaders.ipynb
+  - file: Week 10/Week 10 Optimization Loop.ipynb
+  - file: Week 10/Week 10 Tensorboard.ipynb
+  - file: Week 10/Week 10 Transforms.ipynb
+  - file: Week 10/Week 10 Visualizing Models, ata and Training With Tensorboard.ipynb
+- caption: Week 11
+  chapters:
+  - file: Week 11/Week11_CNN_Convolution_for_Images.ipynb
+  - file: Week 11/Week11_CNN_LENET.ipynb
+  - file: Week 11/Week11_CNN_Padding_Stride_Pooling.ipynb
+  - file: Week 11/Week11_Convolution_Neural_Networks.ipynb
+- caption: Week 12
+  chapters:
+  - file: Week 12/Week12_CNN_Batchnormalize.ipynb
+- caption: Final Exam
+  chapters:
+  - file: Final Exam/Paper 1/CNNs for MNIST.ipynb
+  - file: Final Exam/Paper 2/Complete Twitter Sentiment Fix.ipynb
+  - file: Final Exam/Paper 2/Twitter Sentiment Analysis-Copy1.ipynb
+  - file: Final Exam/Paper 2/Twitter Sentiment Fix-Copy1.ipynb
+  - file: Final Exam/Paper 2/Twitter Sentiment Fix.ipynb
